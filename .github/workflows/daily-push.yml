@@ -2,8 +2,8 @@ name: Daily AI Agent Hotspot
 
 on:
   schedule:
-    # GitHub Actions 使用 UTC；03:00 UTC = 北京时间 11:00（UTC+8，无夏令时）
-    - cron: "0 3 * * *"
+    # 临时测试：13:40 UTC = 北京时间 21:40（验证后改回 0 3 * * *）
+    - cron: "40 13 * * *"
   workflow_dispatch:
 
 permissions:

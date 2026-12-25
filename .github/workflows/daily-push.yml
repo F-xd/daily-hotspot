@@ -2,7 +2,7 @@ name: Daily AI Agent Hotspot
 
 on:
   schedule:
-    # 临时测试：13:40 UTC = 北京时间 21:40（验证后改回 0 3 * * *）
+    # 临时测试：21:40 北京时间 = 13:40 UTC；验证后改回 "0 3 * * *"（每天 11:00 北京时间）
     - cron: "40 13 * * *"
   workflow_dispatch:
 

@@ -1,0 +1,17 @@
+[Unit]
+Description=AI Agent hotspot daily report
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=aiagent
+Group=aiagent
+WorkingDirectory=/opt/aiagent-hotspot
+EnvironmentFile=/opt/aiagent-hotspot/.env
+ExecStart=/opt/aiagent-hotspot/.venv/bin/python -m aiagent_hotspot schedule
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

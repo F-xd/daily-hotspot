@@ -1,0 +1,337 @@
+{
+  "report_date": "2026-12-25",
+  "generated_at": "2026-12-25T18:04:51.048065+08:00",
+  "board": {
+    "code": "BK0809",
+    "name": "AI智能体"
+  },
+  "constituent_count": 202,
+  "weights": {
+    "turnover": 0.4,
+    "change_pct": 0.3,
+    "net_inflow": 0.2,
+    "news_mentions": 0.1
+  },
+  "items": [
+    {
+      "rank": 1,
+      "code": "002212",
+      "name": "天融信",
+      "price": 8.47,
+      "change_pct": 10.0,
+      "turnover": 936640000.0,
+      "net_inflow": 163598693.65,
+      "news_mentions": 46,
+      "score": 68.31,
+      "factor_scores": {
+        "turnover": 28.53,
+        "change_pct": 100.0,
+        "net_inflow": 84.49,
+        "news_mentions": 100.0
+      },
+      "summary": "AI智能体热股：涨10.00%，成交9.37亿，主力净流入1.64亿，当日新闻46条。",
+      "news_links": [
+        {
+          "title": "天融信12月25日龙虎榜数据",
+          "url": "https://finance.eastmoney.com/a/202612253964382427.html",
+          "source": "证券时报网",
+          "published_at": "2026-12-25T16:58:00+08:00"
+        },
+        {
+          "title": "天融信(002212)龙虎榜数据(12-25)",
+          "url": "https://stock.eastmoney.com/a/202612253964352886.html",
+          "source": "东方财富Choice数据",
+          "published_at": "2026-12-25T16:27:02+08:00"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "code": "601360",
+      "name": "三六零",
+      "price": 9.08,
+      "change_pct": 0.11,
+      "turnover": 2196280000.0,
+      "net_inflow": 121624284.38,
+      "news_mentions": 6,
+      "score": 64.08,
+      "factor_scores": {
+        "turnover": 67.06,
+        "change_pct": 67.03,
+        "net_inflow": 79.22,
+        "news_mentions": 13.04
+      },
+      "summary": "AI智能体热股：涨0.11%，成交21.96亿，主力净流入1.22亿，当日新闻6条。",
+      "news_links": [
+        {
+          "title": "12月25日15只股盘后交易额超500万元",
+          "url": "https://finance.eastmoney.com/a/202612253964365822.html",
+          "source": "证券时报网",
+          "published_at": "2026-12-25T16:41:00+08:00"
+        },
+        {
+          "title": "又一蠕虫病毒被捕获！数据安全概念逆势走强 融资客抢筹8股过亿（名单）",
+          "url": "https://finance.eastmoney.com/a/202612253964242362.html",
+          "source": "东方财富研究中心",
+          "published_at": "2026-12-25T11:39:06+08:00"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "code": "300674",
+      "name": "宇信科技",
+      "price": 21.85,
+      "change_pct": -3.74,
+      "turnover": 3049240000.0,
+      "net_inflow": -203241222.68,
+      "news_mentions": 13,
+      "score": 64.03,
+      "factor_scores": {
+        "turnover": 93.16,
+        "change_pct": 54.2,
+        "net_inflow": 38.41,
+        "news_mentions": 28.26
+      },
+      "summary": "AI智能体热股：跌3.74%，成交30.49亿，主力净流出2.03亿，当日新闻13条。",
+      "news_links": [
+        {
+          "title": "12月25日15只股盘后交易额超500万元",
+          "url": "https://finance.eastmoney.com/a/202612253964365822.html",
+          "source": "证券时报网",
+          "published_at": "2026-12-25T16:41:00+08:00"
+        },
+        {
+          "title": "【数据揭秘】融资客看好个股一览",
+          "url": "https://finance.eastmoney.com/a/202612253964219583.html",
+          "source": "证券时报网",
+          "published_at": "2026-12-25T10:37:00+08:00"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "code": "002467",
+      "name": "二六三",
+      "price": 6.88,
+      "change_pct": -3.91,
+      "turnover": 3272940000.0,
+      "net_inflow": -487152573.84,
+      "news_mentions": 10,
+      "score": 58.81,
+      "factor_scores": {
+        "turnover": 100.0,
+        "change_pct": 53.63,
+        "net_inflow": 2.74,
+        "news_mentions": 21.74
+      },
+      "summary": "AI智能体热股：跌3.91%，成交32.73亿，主力净流出4.87亿，当日新闻10条。",
+      "news_links": [
+        {
+          "title": "二六三龙虎榜数据（12月25日）",
+          "url": "https://finance.eastmoney.com/a/202612253964382250.html",
+          "source": "证券时报网",
+          "published_at": "2026-12-25T16:58:00+08:00"
+        },
+        {
+          "title": "二六三(002467)龙虎榜数据(12-25)",
+          "url": "https://stock.eastmoney.com/a/202612253964350933.html",
+          "source": "东方财富Choice数据",
+          "published_at": "2026-12-25T16:26:44+08:00"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "code": "000032",
+      "name": "深桑达Ａ",
+      "price": 11.24,
+      "change_pct": 4.36,
+      "turnover": 909140000.0,
+      "net_inflow": 287029695.44,
+      "news_mentions": 10,
+      "score": 57.61,
+      "factor_scores": {
+        "turnover": 27.68,
+        "change_pct": 81.2,
+        "net_inflow": 100.0,
+        "news_mentions": 21.74
+      },
+      "summary": "AI智能体热股：涨4.36%，成交9.09亿，主力净流入2.87亿，当日新闻10条。",
+      "news_links": [
+        {
+          "title": "大宗交易：深桑达A成交500.93万元，折价13.70%（12-25）",
+          "url": "https://stock.eastmoney.com/a/202612253964357935.html",
+          "source": "东方财富Choice数据",
+          "published_at": "2026-12-25T16:33:00+08:00"
+        },
+        {
+          "title": "13股特大单净流入资金超2亿元",
+          "url": "https://finance.eastmoney.com/a/202612253964379817.html",
+          "source": "证券时报网",
+          "published_at": "2026-12-25T17:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "code": "300124",
+      "name": "汇川技术",
+      "price": 59.69,
+      "change_pct": -0.88,
+      "turnover": 1576110000.0,
+      "net_inflow": -152211585.57,
+      "news_mentions": 12,
+      "score": 49.93,
+      "factor_scores": {
+        "turnover": 48.09,
+        "change_pct": 63.73,
+        "net_inflow": 44.82,
+        "news_mentions": 26.09
+      },
+      "summary": "AI智能体热股：跌0.88%，成交15.76亿，主力净流出1.52亿，当日新闻12条。",
+      "news_links": [
+        {
+          "title": "机械设备行业今日净流出资金49.23亿元，宇树科技-W等13股净流出资金超亿元",
+          "url": "https://finance.eastmoney.com/a/202612253964401565.html",
+          "source": "证券时报网",
+          "published_at": "2026-12-25T17:26:00+08:00"
+        },
+        {
+          "title": "车卖到欧洲，订单落在电池：把握新能源行情，创业板新能源ETF景顺(159187)接的是哪一段？",
+          "url": "https://stock.eastmoney.com/a/202612253964289516.html",
+          "source": "界面新闻",
+          "published_at": "2026-12-25T14:04:19+08:00"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "code": "300058",
+      "name": "蓝色光标",
+      "price": 11.7,
+      "change_pct": -6.55,
+      "turnover": 2782120000.0,
+      "net_inflow": -508986181.72,
+      "news_mentions": 10,
+      "score": 49.62,
+      "factor_scores": {
+        "turnover": 84.98,
+        "change_pct": 44.83,
+        "net_inflow": 0.0,
+        "news_mentions": 21.74
+      },
+      "summary": "AI智能体热股：跌6.55%，成交27.82亿，主力净流出5.09亿，当日新闻10条。",
+      "news_links": [
+        {
+          "title": "传媒行业资金流出榜：蓝色光标等5股净流出资金超亿元",
+          "url": "https://finance.eastmoney.com/a/202612253964401228.html",
+          "source": "证券时报网",
+          "published_at": "2026-12-25T17:26:00+08:00"
+        },
+        {
+          "title": "两市主力资金净流出375.97亿元，电子行业净流出居首",
+          "url": "https://finance.eastmoney.com/a/202612253964401111.html",
+          "source": "证券时报网",
+          "published_at": "2026-12-25T17:26:00+08:00"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "code": "300768",
+      "name": "迪普科技",
+      "price": 18.72,
+      "change_pct": 5.11,
+      "turnover": 707440000.0,
+      "net_inflow": 81487676.07,
+      "news_mentions": 4,
+      "score": 49.42,
+      "factor_scores": {
+        "turnover": 21.51,
+        "change_pct": 83.7,
+        "net_inflow": 74.18,
+        "news_mentions": 8.7
+      },
+      "summary": "AI智能体热股：涨5.11%，成交7.07亿，主力净流入8148.77万，当日新闻4条。",
+      "news_links": [
+        {
+          "title": "网络安全异动，创业板软件ETF华夏（159256）持仓股深信服上涨6%",
+          "url": "https://stock.eastmoney.com/a/202612253964228969.html",
+          "source": "每日经济新闻",
+          "published_at": "2026-12-25T11:06:42+08:00"
+        },
+        {
+          "title": "量子科技概念活跃 恒宝股份3连板",
+          "url": "https://finance.eastmoney.com/a/202612253964194847.html",
+          "source": "证券时报网",
+          "published_at": "2026-12-25T09:52:00+08:00"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "code": "300857",
+      "name": "协创数据",
+      "price": 107.35,
+      "change_pct": -7.88,
+      "turnover": 1850010000.0,
+      "net_inflow": 30688374.0,
+      "news_mentions": 5,
+      "score": 49.35,
+      "factor_scores": {
+        "turnover": 56.47,
+        "change_pct": 40.4,
+        "net_inflow": 67.8,
+        "news_mentions": 10.87
+      },
+      "summary": "AI智能体热股：跌7.88%，成交18.50亿，主力净流入3068.84万，当日新闻5条。",
+      "news_links": [
+        {
+          "title": "协创数据：控股股东获不超4.5亿元增持专项贷款",
+          "url": "https://finance.eastmoney.com/a/202612253964387327.html",
+          "source": "财中社",
+          "published_at": "2026-12-25T17:06:00+08:00"
+        },
+        {
+          "title": "协创数据：控股股东获不超4.5亿元增持专项贷款承诺函",
+          "url": "https://finance.eastmoney.com/a/202612253964370746.html",
+          "source": "界面新闻",
+          "published_at": "2026-12-25T16:49:05+08:00"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "code": "002987",
+      "name": "京北方",
+      "price": 12.46,
+      "change_pct": 0.65,
+      "turnover": 923960000.0,
+      "net_inflow": 63903319.38,
+      "news_mentions": 3,
+      "score": 46.95,
+      "factor_scores": {
+        "turnover": 28.14,
+        "change_pct": 68.83,
+        "net_inflow": 71.97,
+        "news_mentions": 6.52
+      },
+      "summary": "AI智能体热股：涨0.65%，成交9.24亿，主力净流入6390.33万，当日新闻3条。",
+      "news_links": [
+        {
+          "title": "【盘中播报】23只股长线走稳 站上年线",
+          "url": "https://finance.eastmoney.com/a/202612253964297832.html",
+          "source": "证券时报网",
+          "published_at": "2026-12-25T14:29:00+08:00"
+        },
+        {
+          "title": "全球网安巨头爆单！网安概念股再度走强，天融信、启明星辰先后涨停！高盛看好2027年网安赛道！软件ETF汇添富(159590)指数涨近1%",
+          "url": "https://stock.eastmoney.com/a/202612253964214310.html",
+          "source": "界面新闻",
+          "published_at": "2026-12-25T10:32:33+08:00"
+        }
+      ]
+    }
+  ]
+}

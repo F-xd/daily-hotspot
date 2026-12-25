@@ -1,0 +1,54 @@
+name: Daily AI Agent Hotspot
+
+on:
+  schedule:
+    # GitHub Actions 使用 UTC；03:00 UTC = 北京时间 11:00（UTC+8，无夏令时）
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aiagent-hotspot-daily
+  cancel-in-progress: false
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Asia/Shanghai
+      PYTHONUNBUFFERED: "1"
+      PUSH_CHANNELS: feishu
+      FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+      FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
+      REQUEST_TIMEOUT: "25"
+      HTTP_RETRIES: "3"
+      HTTP_BACKOFF: "1.0"
+      REPORT_DIR: data/reports
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch, rank and push
+        run: python -m aiagent_hotspot run
+
+      - name: Upload daily report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-report-${{ github.run_id }}
+          path: data/reports/
+          if-no-files-found: ignore
+          retention-days: 14

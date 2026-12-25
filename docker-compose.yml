@@ -1,0 +1,21 @@
+services:
+  aiagent-hotspot:
+    build: .
+    image: aiagent-hotspot:latest
+    container_name: aiagent-hotspot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      TZ: Asia/Shanghai
+      REPORT_DIR: /app/data/reports
+    volumes:
+      - reports:/app/data/reports
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  reports:
